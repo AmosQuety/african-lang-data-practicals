@@ -1,23 +1,25 @@
 # Progress
 
-Last updated: 2026-12-06 14:40
+Last updated: 2026-12-06 20:30
 
 ## Now
-Capstone (Rukiga and Yoruba short text and proverbs dataset) is graded. Working on the lecturer's revision feedback and the Dec 10 seminar poster. Sample-entries table drafted.
+Capstone (Rukiga and Yoruba short text and proverbs dataset) is graded. Working on the lecturer's revision feedback and the Dec 10 seminar poster. Local seminar deck built (10 slides, offline HTML) with sample-entries table and speaker notes.
 
 ## Next
-1. Decide poster template (two Canva links were sent) and who presents what with the co-author.
-2. Add the sample table to the paper and rebuild the PDF/DOCX.
-3. Draft poster text: motivation, curation process and licence, statistics and dataset link, limitations, future work.
-4. Rehearse the 10-minute talk before the seminar (Thu 2026-12-10, 19:00 EAT).
+1. Review the deck with Jesulewami and agree the presenter split (proposal is in the speaker notes).
+2. Copy the text into the Canva poster template (the link only shows its title to tools; export it as PDF/PNG to match its layout).
+3. Add the sample table to the paper and rebuild the PDF/DOCX (not started).
+4. Ask Jesulewami to check yor-0015's translation.
+5. Rehearse the 10-minute talk before the seminar (Thu 2026-12-10, 19:00 EAT).
 
 ## Done recently
+- 2026-12-06: built ~/Downloads/Capstone/revision/seminar_deck.html (stats verified against the paper)
 - 2026-12-06: drafted sample table from the released dataset (~/Downloads/Capstone/revision/sample_table.md)
 - 2026-12-02: capstone graded 95/100 with revision feedback (sample table, poster)
 - 2026-11: practical1 cross-checked review and dataset card (see git log)
 
 ## Open questions / blockers
-- Which Canva template to use (the email and the Classroom comment link different ones).
+- Canva template chosen: the lecturer's (Classroom comment). Layout not yet seen.
 - Capstone data lives on branch `practical2-run`; this branch is `practical1-run` (Luganda MasakhaNER, a different task).
 
 ## Context to remember
