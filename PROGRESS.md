@@ -1,13 +1,13 @@
 # Progress
 
-Last updated: 2026-12-06 23:00
+Last updated: 2026-12-06 23:15
 
 ## Now
 Capstone (Rukiga and Yoruba short text and proverbs dataset) is graded. Working on the lecturer's revision feedback and the Dec 10 seminar poster. Poster follows the Tonative template and has had a reviewer pass (bigger fonts, 63:15 imbalance and scraping challenge in Limitations, RYCDL and token columns spelled out); author line shows Amos's email only, Jesulewami's pending. Talk deck built, and sample table added to a revised copy of the paper (3 pages). All in ~/Downloads/Capstone/revision/.
 
 ## Next
 0. Author emails: poster now shows amosnabasa4@gmail.com (user has no Tonative address). Waiting on Jesulewami's email; then rebuild with AUTHOR_EMAILS="a, b" and re-export poster.pdf.
-0b. Cynthia emailed 2026-12-06 18:52 UTC: Canva template is view-only, asked for edit access or a "use as template" link. No reply yet. If none by Tue, present from poster.pdf.
+0b. Cynthia emailed 2026-12-06 18:52 UTC: Canva template is view-only, asked for edit access or a "use as template" link. No reply yet. Follow-up with the missing screenshot sent (user, 2026-12-06). If none by Tue, present from poster.pdf.
 0c. Tue 2026-12-08 (regular class time): office hour with Cynthia; show the poster, ask if one page is what she expects.
 0d. Scan the QR with a phone and open the dataset link while logged out (link returns 200 from curl; QR decode not machine-checked).
 1. Review the poster and deck with Jesulewami and agree the presenter split (proposal is in the speaker notes).
