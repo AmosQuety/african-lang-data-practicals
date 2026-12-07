@@ -1,14 +1,15 @@
 # Progress
 
-Last updated: 2026-12-07 19:15
+Last updated: 2026-12-07 19:40
 
 ## Now
 Capstone (Rukiga and Yoruba short text and proverbs dataset) is graded. Working on the lecturer's revision feedback and the Dec 10 seminar poster. Poster follows the Tonative template and has had a reviewer pass (bigger fonts, 63:15 imbalance and scraping challenge in Limitations, RYCDL and token columns spelled out); author line shows Amos's email only, Jesulewami's pending. Talk deck built, and sample table added to a revised copy of the paper (3 pages). All in ~/Downloads/Capstone/revision/.
 
 ## Next
+000. Presenter guide written: ~/Downloads/Capstone/revision/Presenter_Guide.docx (run of show, numbers, likely questions, checklist). Speaker split is still a proposal until agreed with Jesulewami.
 00. Poster now exists in Cynthia's PowerPoint template: ~/Downloads/Capstone/revision/Rukiga_Yoruba_Poster.pptx (+ .pdf). Open it in PowerPoint/LibreOffice to check fonts (template uses Muli), then bring to the Tue 17:00 office hour. Add Jesulewami's email when known. QR decode not yet machine-checked.
 0. Author emails: poster now shows amosnabasa4@gmail.com (user has no Tonative address). Waiting on Jesulewami's email; then rebuild with AUTHOR_EMAILS="a, b" and re-export poster.pdf.
-0b. Cynthia replied 2026-12-07 05:33 UTC: make a copy of the Canva template, or edit the attached PowerPoint (saved at ~/Downloads/Tonative Data Academy Poster Template.pptx). She did not address the view-only error; the pptx unblocks us. Short thank-you reply suggested, not sent yet.
+0b. Cynthia replied 2026-12-07 05:33 UTC: make a copy of the Canva template, or edit the attached PowerPoint. User has replied to her (2026-12-07).
 0c. Tue 2026-12-08 (regular class time): office hour with Cynthia; show the poster, ask if one page is what she expects.
 0d. Scan the QR with a phone and open the dataset link while logged out (link returns 200 from curl; QR decode not machine-checked).
 1. Review the poster and deck with Jesulewami and agree the presenter split (proposal is in the speaker notes).
